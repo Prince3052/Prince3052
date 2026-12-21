@@ -40,4 +40,4 @@
 
 
 ### Watch snake is eating my Github contribution
-![snake gif](https://github.com/Prince3052/Prince3052/blob/output/github-contribution-grid-snake.svg)
+![snake](https://raw.githubusercontent.com/Prince3052/Prince3052/output/snake-purple.svg)
