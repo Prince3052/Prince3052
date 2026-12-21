@@ -5,8 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=prince3052" alt="prince3052" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
 - 🔭 I’m currently working on [Sharma Furniture](https://github.com/Prince3052/Sharma-Furniture)
 
 - 🌱 I’m currently learning **Django (Python Framework) and SQL**
@@ -25,9 +23,9 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/prince sahrma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="prince sahrma" height="30" width="40" /></a>
-<a href="https://fb.com/prince sharma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="prince sharma" height="30" width="40" /></a>
-<a href="https://instagram.com/iamprincesharma_04" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iamprincesharma_04" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/prince-sharma-1a859b322/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="prince-sharma-1a859b322/" height="30" width="40" /></a>
+<a href="https://fb.com/prince.sharma.182706/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="prince.sharma.182706/" height="30" width="40" /></a>
+<a href="https://instagram.com/iamprincesharma__04" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iamprincesharma__04" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/princesharma3052" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="princesharma3052" height="30" width="40" /></a>
 </p>
 
