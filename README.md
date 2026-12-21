@@ -37,3 +37,6 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=prince3052&show_icons=true&locale=en" alt="prince3052" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=prince3052&" alt="prince3052" /></p>
+
+### Watch snake is eating my Github contribution
+![snake gif](https://github.com/Prince3052/Prince3052/blob/output/github-contribution-grid-snake.svg)
